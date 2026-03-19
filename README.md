@@ -1,16 +1,16 @@
-## Hi there 👋
+# Antony Vásquez
+Industrial Engineering Student @UPC | Lima, Perú
 
-<!--
-**antony-vasquez/antony-vasquez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
+Estudiante de Ingeniería Industrial con enfoque en Data Analytics 
+y Supply Chain. Actualmente construyendo skills en Python y SQL.
 
-Here are some ideas to get you started:
+## En progreso
+- SQL para Analytics
+- Data Science Foundations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Excel Avanzado · Power BI · Python (básico) · SQL (en curso)
+
+## Próximamente
+Proyectos de análisis aplicados a operaciones y supply chain.
