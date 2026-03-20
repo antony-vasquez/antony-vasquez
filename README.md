@@ -1,16 +1,17 @@
 # Antony Vásquez
-Industrial Engineering Student @UPC | Lima, Perú
+Industrial Engineering Student @ UPC | Lima, Perú
 
-## Sobre mí
-Estudiante de Ingeniería Industrial con enfoque en Data Analytics 
-y Supply Chain. Actualmente construyendo skills en Python y SQL.
+## About Me
+Industrial Engineering student with a focus on Data Analytics 
+and Supply Chain. Currently building skills in Python and SQL.
 
-## En progreso
-- SQL para Analytics
+## Currently Learning
+- Python for Everybody (Dr. Chuck Severance)
+- SQL for Analytics
 - Data Science Foundations
 
 ## Stack
-Excel Avanzado · Power BI · Python (básico) · SQL (en curso)
+Excel · Power BI · Python (basics) · SQL (in progress)
 
-## Próximamente
-Proyectos de análisis aplicados a operaciones y supply chain.
+## Coming Soon
+Data analytics projects applied to operations and supply chain.
